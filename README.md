@@ -1,1 +1,1 @@
-# amm_challenge
+# Paradigm AMM Challenge
